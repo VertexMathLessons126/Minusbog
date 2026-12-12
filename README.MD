@@ -1,1 +1,2 @@
-# Just a rip from -b
+# Just a rip of -b
+thanks Bog
